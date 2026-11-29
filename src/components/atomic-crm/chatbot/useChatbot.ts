@@ -8,7 +8,7 @@ import {
 } from "./chatbotActions";
 
 const OPENROUTER_API_URL = "https://openrouter.ai/api/v1/chat/completions";
-const OPENROUTER_MODEL = "google/gemini-2.5-flash-preview";
+const OPENROUTER_MODEL = "anthropic/claude-sonnet-4";
 const STORAGE_KEY = "crm_openrouter_api_key";
 const ENV_API_KEY = import.meta.env.VITE_OPENROUTER_API_KEY ?? "";
 
